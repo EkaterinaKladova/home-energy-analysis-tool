@@ -41,7 +41,7 @@ export function CustomFileUpload({ name }: { name: string }) {
 				<HelpButton keyName="download.help" />
 			</div>
 
-			<div className="mb-6 mt-1 text-sm text-gray-600">
+			<div className="mt-1 text-sm text-gray-600">
 				The file must be a CSV.
 				<br />
 				<strong>Using National Grid?</strong> Follow{" "}
